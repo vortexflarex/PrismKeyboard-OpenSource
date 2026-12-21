@@ -2,9 +2,9 @@
 
 An English iPhone keyboard and companion settings app focused on customization, offline suggestions, emoji, clipboard clips and optional online GIF search.
 
-**Version 1.0.10.** This is a proposed public release snapshot of the private project's December 5, 2026 build. The matching private GitHub workflow completed successfully. The flattened release layout has not yet been built.
+**Version 1.0.10.** Open-source release. The [release verification workflow](https://github.com/vortexflarex/PrismKeyboard-OpenSource/actions/runs/50727351475) successfully compiled the iOS app, ran core and simulator startup/typing tests, and packaged an unsigned IPA.
 
-**This download contains source code, not an installable IPA.** The core Swift tests passed in Linux. The iOS app still needs an Xcode build, signing and testing on a physical iPhone. No App Store submission is involved.
+**This download contains source code, not an installable IPA.** The core Swift tests, Xcode build and simulator startup/typing tests passed. Signing and physical iPhone testing remain separate. No App Store submission is involved.
 
 ## Included
 
@@ -24,10 +24,9 @@ An English iPhone keyboard and companion settings app focused on customization, 
 
 ## What still needs verification
 
-1. A successful Xcode build of both targets. This workspace had no Xcode or iOS SDK.
-2. Signing with a profile supporting the embedded keyboard **and App Groups**.
-3. Real-device keyboard behavior, layout, dictation, image paste, memory usage and recovery after extension restarts.
-4. Live GIPHY requests after an API key is supplied. No key is bundled and the live API has not been tested here.
+1. Signing with a profile supporting the embedded keyboard **and App Groups**.
+2. Real-device keyboard behavior, layout, dictation, image paste, memory usage and recovery after extension restarts.
+3. Live GIPHY requests after an API key is supplied. No key is bundled and the live API has not been tested here.
 
 This is a custom initial implementation. Its prediction and swipe engines do not have SwiftKey's trained models or accuracy. It cannot read SwiftKey's private learned model. Backup/import supports Prism's format, not SwiftKey exports.
 
@@ -42,7 +41,7 @@ The included GitHub Actions workflow uses a Mac build runner:
 5. After a successful run, download **Prism-unsigned-IPA-1.0.10** from the run's artifacts and extract `Prism-unsigned.ipa`.
 6. Sign the IPA and its embedded keyboard using a signing setup that supports their shared App Group. Then install on your registered iPhone.
 
-The private repository workflow completed successfully for the original source archive; this reorganized snapshot has not been built. GitHub runner availability and any account limits belong to your GitHub account. A first Mac build may expose iOS-specific compile issues that the Linux checks cannot detect.
+The [release verification workflow](https://github.com/vortexflarex/PrismKeyboard-OpenSource/actions/runs/50727351475) completed successfully on the reviewed code. GitHub runner availability and any account limits belong to your GitHub account. Signing and physical-device testing remain necessary.
 
 ## Build on a Mac
 
