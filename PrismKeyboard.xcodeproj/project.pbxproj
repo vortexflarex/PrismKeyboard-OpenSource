@@ -1,0 +1,880 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = 1;
+	"classes" = {
+	};
+	"objectVersion" = 56;
+	"objects" = {
+		"09BBA15A9C749E9AEAECEDA1" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "App/AnimationPreviewFixture.swift";
+			"sourceTree" = "<group>";
+		};
+		"6A2663867C703B88F980CF52" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "App/ClipboardHistoryView.swift";
+			"sourceTree" = "<group>";
+		};
+		"387D633F717B98F851369480" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "App/DictationView.swift";
+			"sourceTree" = "<group>";
+		};
+		"0A7058263261D6DD82F2D089" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "App/PrismKeyboardApp.swift";
+			"sourceTree" = "<group>";
+		};
+		"5B2938C7FCBFB2207D693986" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "App/SharingDetailsView.swift";
+			"sourceTree" = "<group>";
+		};
+		"13BF1401C3575E0E72430355" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Keyboard/EmojiBrowser.swift";
+			"sourceTree" = "<group>";
+		};
+		"9F29C255410876929BEDBB1B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Keyboard/KeyBoardView.swift";
+			"sourceTree" = "<group>";
+		};
+		"2C5E25D7093CA83B1D62DC53" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Keyboard/KeyboardPanels.swift";
+			"sourceTree" = "<group>";
+		};
+		"9C45E93A924FF8E54B9F8FEE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Keyboard/KeyboardSettingsPanel.swift";
+			"sourceTree" = "<group>";
+		};
+		"4E5BE7978DD06C251624E820" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Keyboard/KeyboardViewController.swift";
+			"sourceTree" = "<group>";
+		};
+		"7AEF1D57C10945A9ED0058BB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/AnimatedThumbnail.swift";
+			"sourceTree" = "<group>";
+		};
+		"E62B01B66B5CD356848CC48B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/EmojiCatalog.swift";
+			"sourceTree" = "<group>";
+		};
+		"D7376D5CB718AE0058CCB958" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/EnglishWords.swift";
+			"sourceTree" = "<group>";
+		};
+		"382D8B67F8DFFA89FB6C284E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/GiphyClient.swift";
+			"sourceTree" = "<group>";
+		};
+		"6E3E7BC7D1D8DBA5C5DD70AF" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/GiphyPayload.swift";
+			"sourceTree" = "<group>";
+		};
+		"0BA84923B83DDFBEB8F9D73D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/KeyPreviewLayout.swift";
+			"sourceTree" = "<group>";
+		};
+		"01B1CF0C77AB94C0BF9D82FE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/LocalStoreMigration.swift";
+			"sourceTree" = "<group>";
+		};
+		"304A8D2C76D29DB62E999568" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/Models.swift";
+			"sourceTree" = "<group>";
+		};
+		"D04F53D3F3A9696212162EC2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/PredictionEngine.swift";
+			"sourceTree" = "<group>";
+		};
+		"8F8828F4BE01BB1CB9E147AD" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/SharedStore.swift";
+			"sourceTree" = "<group>";
+		};
+		"C77EEF6BD86DD96B1D3BE88F" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/SigningGroups.swift";
+			"sourceTree" = "<group>";
+		};
+		"CE541C92377A3F3F80F4F54B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Shared/Theme.swift";
+			"sourceTree" = "<group>";
+		};
+		"DEC4B28008AFEE61854EB620" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "UITests/PrismKeyboardUITests.swift";
+			"sourceTree" = "<group>";
+		};
+		"ADB07CA2D8EDB3652399F408" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.assetcatalog";
+			"path" = "Resources/Assets.xcassets";
+			"sourceTree" = "<group>";
+		};
+		"210CFD3D68D2F27460920F7A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "image.png";
+			"path" = "Resources/PoweredByGIPHY.png";
+			"sourceTree" = "<group>";
+		};
+		"0EFD532ACE97C8FC3ACFA40A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.xml";
+			"path" = "Configuration/PrivacyInfo.xcprivacy";
+			"sourceTree" = "<group>";
+		};
+		"150BABB00C3ACBA5ABADABFE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Configuration/App-Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"AD9563D7F3DC446F629E5B36" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Configuration/Keyboard-Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"A42BCBA3ED025DDEDBE27B5C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.entitlements";
+			"path" = "Configuration/App.entitlements";
+			"sourceTree" = "<group>";
+		};
+		"F1CE868DD7353F649CC4DACB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.entitlements";
+			"path" = "Configuration/Keyboard.entitlements";
+			"sourceTree" = "<group>";
+		};
+		"8A677C6962E0A9A479527735" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = 0;
+			"path" = "Prism.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"8EFCBFC57958A8C5ED0609DF" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.app-extension";
+			"includeInIndex" = 0;
+			"path" = "PrismKeyboard.appex";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"FF53A15057C6CB289948D56A" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.cfbundle";
+			"includeInIndex" = 0;
+			"path" = "PrismUITests.xctest";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"B9E7F2871A3402983868AFC8" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"8A677C6962E0A9A479527735",
+				"8EFCBFC57958A8C5ED0609DF",
+				"FF53A15057C6CB289948D56A",
+			);
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"C69913C7EE4DFDD011BE172F" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"09BBA15A9C749E9AEAECEDA1",
+				"6A2663867C703B88F980CF52",
+				"387D633F717B98F851369480",
+				"0A7058263261D6DD82F2D089",
+				"5B2938C7FCBFB2207D693986",
+				"13BF1401C3575E0E72430355",
+				"9F29C255410876929BEDBB1B",
+				"2C5E25D7093CA83B1D62DC53",
+				"9C45E93A924FF8E54B9F8FEE",
+				"4E5BE7978DD06C251624E820",
+				"7AEF1D57C10945A9ED0058BB",
+				"E62B01B66B5CD356848CC48B",
+				"D7376D5CB718AE0058CCB958",
+				"382D8B67F8DFFA89FB6C284E",
+				"6E3E7BC7D1D8DBA5C5DD70AF",
+				"0BA84923B83DDFBEB8F9D73D",
+				"01B1CF0C77AB94C0BF9D82FE",
+				"304A8D2C76D29DB62E999568",
+				"D04F53D3F3A9696212162EC2",
+				"8F8828F4BE01BB1CB9E147AD",
+				"C77EEF6BD86DD96B1D3BE88F",
+				"CE541C92377A3F3F80F4F54B",
+				"DEC4B28008AFEE61854EB620",
+				"ADB07CA2D8EDB3652399F408",
+				"210CFD3D68D2F27460920F7A",
+				"0EFD532ACE97C8FC3ACFA40A",
+				"150BABB00C3ACBA5ABADABFE",
+				"AD9563D7F3DC446F629E5B36",
+				"A42BCBA3ED025DDEDBE27B5C",
+				"F1CE868DD7353F649CC4DACB",
+				"B9E7F2871A3402983868AFC8",
+			);
+			"sourceTree" = "<group>";
+		};
+		"133B69314BF615C2E9246D69" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "7AEF1D57C10945A9ED0058BB";
+		};
+		"ABBB0B4B0BDFF56179D8F91F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "E62B01B66B5CD356848CC48B";
+		};
+		"B604464C2FA886F100B712B6" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D7376D5CB718AE0058CCB958";
+		};
+		"2A84B08A2E830815CDF38EB8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "382D8B67F8DFFA89FB6C284E";
+		};
+		"23BB322998B99A3DF437B9DC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6E3E7BC7D1D8DBA5C5DD70AF";
+		};
+		"24AC04218A329684AEA2F146" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "0BA84923B83DDFBEB8F9D73D";
+		};
+		"F25CF2F89C2BFC9EA46C3E92" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "01B1CF0C77AB94C0BF9D82FE";
+		};
+		"101F2966A5DBADCBF5469CED" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "304A8D2C76D29DB62E999568";
+		};
+		"F753C6F566562024DBBF2ED5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D04F53D3F3A9696212162EC2";
+		};
+		"8B63C5044ED79FA355C5B037" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "8F8828F4BE01BB1CB9E147AD";
+		};
+		"5622D82E91066086DA887A0A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C77EEF6BD86DD96B1D3BE88F";
+		};
+		"E3C98544982A9E332F90562F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "CE541C92377A3F3F80F4F54B";
+		};
+		"ECEF9ADB4B411CB005B804DF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "09BBA15A9C749E9AEAECEDA1";
+		};
+		"0F309B81F6C769C28F5C48B4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6A2663867C703B88F980CF52";
+		};
+		"51AC5CE2D8D3E2EC0F26F954" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "387D633F717B98F851369480";
+		};
+		"FC2CDDBFDFCD5610280C3CA2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "0A7058263261D6DD82F2D089";
+		};
+		"4FEB62A66D48CBE9F6C13821" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5B2938C7FCBFB2207D693986";
+		};
+		"B677FE966FA359957847696E" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "7AEF1D57C10945A9ED0058BB";
+		};
+		"1F112E5B08388DA2B35D254F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "E62B01B66B5CD356848CC48B";
+		};
+		"0052537DEADDD7B8D4CC36A6" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D7376D5CB718AE0058CCB958";
+		};
+		"8C624EA1B276B43E014B3164" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "382D8B67F8DFFA89FB6C284E";
+		};
+		"B139B584A78BA984F138BDB4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6E3E7BC7D1D8DBA5C5DD70AF";
+		};
+		"A214F5FB81794DFCCB9F1F76" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "0BA84923B83DDFBEB8F9D73D";
+		};
+		"07280126179F7C0E6A830BCF" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "01B1CF0C77AB94C0BF9D82FE";
+		};
+		"5A0EDDDA631CC343B76146E0" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "304A8D2C76D29DB62E999568";
+		};
+		"428A14DA8E66FD43F65B1A7A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "D04F53D3F3A9696212162EC2";
+		};
+		"DB09BAAAA069442D174CFC18" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "8F8828F4BE01BB1CB9E147AD";
+		};
+		"C6602D17D557490BEE63EB1C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C77EEF6BD86DD96B1D3BE88F";
+		};
+		"570D15C20371A3CD1FD41006" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "CE541C92377A3F3F80F4F54B";
+		};
+		"24A2013935FD9B4B589E41B8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "13BF1401C3575E0E72430355";
+		};
+		"77960C116CA1518D33EFD435" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9F29C255410876929BEDBB1B";
+		};
+		"846C9788E306057D702FD846" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2C5E25D7093CA83B1D62DC53";
+		};
+		"EC355C9C538D49F65548FDC5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9C45E93A924FF8E54B9F8FEE";
+		};
+		"04228CC7BDFE89D4EF2FAA8A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "4E5BE7978DD06C251624E820";
+		};
+		"396CEE439B842E20EE1A69EA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "DEC4B28008AFEE61854EB620";
+		};
+		"DBD1B988D60D7B61EC70E957" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "ADB07CA2D8EDB3652399F408";
+		};
+		"20A75064FB2FE82F7A915CC2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "0EFD532ACE97C8FC3ACFA40A";
+		};
+		"4D1ECCDA4372B6200A5A317D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "210CFD3D68D2F27460920F7A";
+		};
+		"203251A334FB8FFF25B4A271" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "0EFD532ACE97C8FC3ACFA40A";
+		};
+		"500274B7F9D84B2BCA3CE2F8" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "244210E48437B6556980A702";
+			"proxyType" = 1;
+			"remoteGlobalIDString" = "04C79AD3521DF131436319F3";
+			"remoteInfo" = "PrismKeyboard";
+		};
+		"0654047E87B8F30852B2617C" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "04C79AD3521DF131436319F3";
+			"targetProxy" = "500274B7F9D84B2BCA3CE2F8";
+		};
+		"CFF9AFAEC0F70A5BC60B74C2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "8EFCBFC57958A8C5ED0609DF";
+			"settings" = {
+				"ATTRIBUTES" = (
+					"CodeSignOnCopy",
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		"C5670A5F2B444CA8E26696F3" = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"dstPath" = "";
+			"dstSubfolderSpec" = 13;
+			"files" = (
+				"CFF9AFAEC0F70A5BC60B74C2",
+			);
+			"name" = "Embed App Extensions";
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"685EC5AD8CAF20CBA30EAD2F" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SWIFT_VERSION" = "5.0";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+				"SDKROOT" = "iphoneos";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"ENABLE_STRICT_OBJC_MSGSEND" = "YES";
+				"GCC_C_LANGUAGE_STANDARD" = "gnu17";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"PRISM_BUNDLE_ID" = "org.prismkeyboard.personal";
+				"PRISM_APP_GROUP" = "group.$(PRISM_BUNDLE_ID)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"664642617E4A7D68CDAE216B" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SWIFT_VERSION" = "5.0";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+				"SDKROOT" = "iphoneos";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"ENABLE_STRICT_OBJC_MSGSEND" = "YES";
+				"GCC_C_LANGUAGE_STANDARD" = "gnu17";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"PRISM_BUNDLE_ID" = "org.prismkeyboard.personal";
+				"PRISM_APP_GROUP" = "group.$(PRISM_BUNDLE_ID)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"7ED5184A5487DF185E3420D0" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"685EC5AD8CAF20CBA30EAD2F",
+				"664642617E4A7D68CDAE216B",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"5DA529901DAC6B82A62A59DB" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"MARKETING_VERSION" = "1.0.10";
+				"CURRENT_PROJECT_VERSION" = "11";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"PRODUCT_NAME" = "Prism";
+				"PRODUCT_MODULE_NAME" = "Prism";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(PRISM_BUNDLE_ID)";
+				"INFOPLIST_FILE" = "Configuration/App-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Configuration/App.entitlements";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"7035812DF1A42504AE71A1C8" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"MARKETING_VERSION" = "1.0.10";
+				"CURRENT_PROJECT_VERSION" = "11";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"PRODUCT_NAME" = "Prism";
+				"PRODUCT_MODULE_NAME" = "Prism";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(PRISM_BUNDLE_ID)";
+				"INFOPLIST_FILE" = "Configuration/App-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Configuration/App.entitlements";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"1A3A93E5C91B1C47D83D97E5" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"5DA529901DAC6B82A62A59DB",
+				"7035812DF1A42504AE71A1C8",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"AFF87A50730392B6633ACECE" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"133B69314BF615C2E9246D69",
+				"ABBB0B4B0BDFF56179D8F91F",
+				"B604464C2FA886F100B712B6",
+				"2A84B08A2E830815CDF38EB8",
+				"23BB322998B99A3DF437B9DC",
+				"24AC04218A329684AEA2F146",
+				"F25CF2F89C2BFC9EA46C3E92",
+				"101F2966A5DBADCBF5469CED",
+				"F753C6F566562024DBBF2ED5",
+				"8B63C5044ED79FA355C5B037",
+				"5622D82E91066086DA887A0A",
+				"E3C98544982A9E332F90562F",
+				"ECEF9ADB4B411CB005B804DF",
+				"0F309B81F6C769C28F5C48B4",
+				"51AC5CE2D8D3E2EC0F26F954",
+				"FC2CDDBFDFCD5610280C3CA2",
+				"4FEB62A66D48CBE9F6C13821",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"7A4C2DC8FCA657188648E999" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"F9187E824FE171A6F0EFAE28" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"DBD1B988D60D7B61EC70E957",
+				"20A75064FB2FE82F7A915CC2",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"9D0D8F0019B9AC4D4809CB3F" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "1A3A93E5C91B1C47D83D97E5";
+			"buildPhases" = (
+				"AFF87A50730392B6633ACECE",
+				"7A4C2DC8FCA657188648E999",
+				"F9187E824FE171A6F0EFAE28",
+				"C5670A5F2B444CA8E26696F3",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+				"0654047E87B8F30852B2617C",
+			);
+			"name" = "Prism";
+			"productName" = "Prism";
+			"productReference" = "8A677C6962E0A9A479527735";
+			"productType" = "com.apple.product-type.application";
+		};
+		"C4BA87C31ACDD94BABCBCF56" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"MARKETING_VERSION" = "1.0.10";
+				"CURRENT_PROJECT_VERSION" = "11";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"PRODUCT_NAME" = "PrismKeyboard";
+				"PRODUCT_MODULE_NAME" = "PrismKeyboard";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(PRISM_BUNDLE_ID).Keyboard";
+				"INFOPLIST_FILE" = "Configuration/Keyboard-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Configuration/Keyboard.entitlements";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"SKIP_INSTALL" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"96693CDC6E569D6EB733D754" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"MARKETING_VERSION" = "1.0.10";
+				"CURRENT_PROJECT_VERSION" = "11";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				"PRODUCT_NAME" = "PrismKeyboard";
+				"PRODUCT_MODULE_NAME" = "PrismKeyboard";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(PRISM_BUNDLE_ID).Keyboard";
+				"INFOPLIST_FILE" = "Configuration/Keyboard-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Configuration/Keyboard.entitlements";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"SKIP_INSTALL" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"1356C940C53B4D7ED051658D" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"C4BA87C31ACDD94BABCBCF56",
+				"96693CDC6E569D6EB733D754",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"292CD50A9B7F191E667ECD52" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"B677FE966FA359957847696E",
+				"1F112E5B08388DA2B35D254F",
+				"0052537DEADDD7B8D4CC36A6",
+				"8C624EA1B276B43E014B3164",
+				"B139B584A78BA984F138BDB4",
+				"A214F5FB81794DFCCB9F1F76",
+				"07280126179F7C0E6A830BCF",
+				"5A0EDDDA631CC343B76146E0",
+				"428A14DA8E66FD43F65B1A7A",
+				"DB09BAAAA069442D174CFC18",
+				"C6602D17D557490BEE63EB1C",
+				"570D15C20371A3CD1FD41006",
+				"24A2013935FD9B4B589E41B8",
+				"77960C116CA1518D33EFD435",
+				"846C9788E306057D702FD846",
+				"EC355C9C538D49F65548FDC5",
+				"04228CC7BDFE89D4EF2FAA8A",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"6FD53DDBB30696E48E931807" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"EA8287346F9F4C8FEE8A0B1D" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"4D1ECCDA4372B6200A5A317D",
+				"203251A334FB8FFF25B4A271",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"04C79AD3521DF131436319F3" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "1356C940C53B4D7ED051658D";
+			"buildPhases" = (
+				"292CD50A9B7F191E667ECD52",
+				"6FD53DDBB30696E48E931807",
+				"EA8287346F9F4C8FEE8A0B1D",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"name" = "PrismKeyboard";
+			"productName" = "PrismKeyboard";
+			"productReference" = "8EFCBFC57958A8C5ED0609DF";
+			"productType" = "com.apple.product-type.app-extension";
+		};
+		"4DE87B2A6FFFB6855E6C7F02" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "244210E48437B6556980A702";
+			"proxyType" = 1;
+			"remoteGlobalIDString" = "9D0D8F0019B9AC4D4809CB3F";
+			"remoteInfo" = "Prism";
+		};
+		"4F43982CEABC4CEB7EDA77EC" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "9D0D8F0019B9AC4D4809CB3F";
+			"targetProxy" = "4DE87B2A6FFFB6855E6C7F02";
+		};
+		"570B30354E0C8B8D51AEE0A9" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"MARKETING_VERSION" = "1.0.10";
+				"CURRENT_PROJECT_VERSION" = "11";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"PRODUCT_NAME" = "PrismUITests";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(PRISM_BUNDLE_ID).UITests";
+				"TEST_TARGET_NAME" = "Prism";
+				"CODE_SIGNING_ALLOWED" = "NO";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ENABLE_TESTABILITY" = "YES";
+			};
+			"name" = "Debug";
+		};
+		"C50EB118E0319FCA74E50DB5" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CODE_SIGN_STYLE" = "Automatic";
+				"DEVELOPMENT_TEAM" = "";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"MARKETING_VERSION" = "1.0.10";
+				"CURRENT_PROJECT_VERSION" = "11";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"PRODUCT_NAME" = "PrismUITests";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(PRISM_BUNDLE_ID).UITests";
+				"TEST_TARGET_NAME" = "Prism";
+				"CODE_SIGNING_ALLOWED" = "NO";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"72EAD7F99458773CFEC6ACC9" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"570B30354E0C8B8D51AEE0A9",
+				"C50EB118E0319FCA74E50DB5",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"7CEA9B3371728EC6DECD5B9C" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"396CEE439B842E20EE1A69EA",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"8DB4D8C12EFE1404B7805AC9" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"DAC1D87F0E5A3821A05AA0DE" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "72EAD7F99458773CFEC6ACC9";
+			"buildPhases" = (
+				"7CEA9B3371728EC6DECD5B9C",
+				"8DB4D8C12EFE1404B7805AC9",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+				"4F43982CEABC4CEB7EDA77EC",
+			);
+			"name" = "PrismUITests";
+			"productName" = "PrismUITests";
+			"productReference" = "FF53A15057C6CB289948D56A";
+			"productType" = "com.apple.product-type.bundle.ui-testing";
+		};
+		"244210E48437B6556980A702" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"LastSwiftUpdateCheck" = "1600";
+				"LastUpgradeCheck" = "1600";
+				"BuildIndependentTargetsInParallel" = "YES";
+				"TargetAttributes" = {
+					"9D0D8F0019B9AC4D4809CB3F" = {
+						"CreatedOnToolsVersion" = "16.0";
+						"SystemCapabilities" = {
+							"com.apple.ApplicationGroups.iOS" = {
+								"enabled" = 1;
+							};
+						};
+					};
+					"04C79AD3521DF131436319F3" = {
+						"CreatedOnToolsVersion" = "16.0";
+						"SystemCapabilities" = {
+							"com.apple.ApplicationGroups.iOS" = {
+								"enabled" = 1;
+							};
+						};
+					};
+					"DAC1D87F0E5A3821A05AA0DE" = {
+						"CreatedOnToolsVersion" = "16.0";
+						"TestTargetID" = "9D0D8F0019B9AC4D4809CB3F";
+					};
+				};
+			};
+			"buildConfigurationList" = "7ED5184A5487DF185E3420D0";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "en";
+			"hasScannedForEncodings" = 0;
+			"knownRegions" = (
+				"en",
+				"Base",
+			);
+			"mainGroup" = "C69913C7EE4DFDD011BE172F";
+			"productRefGroup" = "B9E7F2871A3402983868AFC8";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"9D0D8F0019B9AC4D4809CB3F",
+				"04C79AD3521DF131436319F3",
+				"DAC1D87F0E5A3821A05AA0DE",
+			);
+		};
+	};
+	"rootObject" = "244210E48437B6556980A702";
+}
